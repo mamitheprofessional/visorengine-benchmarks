@@ -1,0 +1,65 @@
+{
+  "generated_at_utc": "2026-08-14T20:31:03+00:00",
+  "classification": "exploratory_development_snapshot_not_independent_validation",
+  "privacy": "allowlisted columns only; prompts, responses, errors, local paths and engine details excluded",
+  "tracks": {
+    "dabstep": {
+      "raw_rows": 140,
+      "public_rows": 140,
+      "systems": [
+        "claude",
+        "deepseek",
+        "gemini_pro",
+        "gpt",
+        "kimi",
+        "qwen",
+        "visorengine"
+      ],
+      "source_run_ids": {
+        "claude": [],
+        "deepseek": [],
+        "gemini_pro": [],
+        "gpt": [],
+        "kimi": [],
+        "qwen": [],
+        "visorengine": [
+          "dbaa04c89072"
+        ]
+      }
+    },
+    "infiagent_ml20": {
+      "raw_rows": 20,
+      "public_rows": 20,
+      "systems": [
+        "visorengine"
+      ],
+      "source_run_ids": {
+        "visorengine": [
+          "6da99c40752f"
+        ]
+      }
+    },
+    "openml_cc18_30": {
+      "append_only_rows": 400,
+      "canonical_rows": 90,
+      "systems": [
+        "autogluon",
+        "flaml",
+        "visorengine-light"
+      ],
+      "source_run_ids": {
+        "autogluon": [
+          "1eea73982179"
+        ],
+        "flaml": [
+          "53889aa33715",
+          "6bc4999512ca",
+          "9feeea898a5b"
+        ],
+        "visorengine-light": [
+          "146b6d3ff4b9"
+        ]
+      }
+    }
+  }
+}

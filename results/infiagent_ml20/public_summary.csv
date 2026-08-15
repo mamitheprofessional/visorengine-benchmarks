@@ -1,0 +1,4 @@
+model_key,level,scenarios,question_accuracy_percent,scored_answer_atoms,correct_answer_atoms,total_elapsed_seconds,total_cost_usd
+visorengine,easy,5,100.0,7,7,51.68,0.0079
+visorengine,hard,10,100.0,13,13,109.68,0.023299999999999998
+visorengine,medium,5,80.0,6,5,75.02,0.0089

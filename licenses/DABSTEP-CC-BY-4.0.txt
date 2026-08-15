@@ -1,0 +1,6 @@
+DABstep: Data Agent Benchmark for Multi-step Reasoning © 2025 by Alexander David Egg,
+Martin Iglesias Goyanes, Andreu Mora, Friso H. Kingma, Thomas Wolf, and Leandro Von Werra
+is licensed under Creative Commons Attribution 4.0 International.
+
+License text: https://creativecommons.org/licenses/by/4.0/legalcode
+Human-readable summary: https://creativecommons.org/licenses/by/4.0/

@@ -1,0 +1,23 @@
+.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.cache/
+.DS_Store
+
+# InfiAgent data is CC BY-NC 4.0 and must be obtained separately.
+infiagent_ml20/data/
+
+# Generated/raw run logs may contain prompts, responses, local paths or provider errors.
+results/**/results.csv
+results/**/attempts.csv
+results/**/upload_seconds.json
+results/**/result_sets/
+
+# OpenML downloads are reproducible from pinned task IDs and should not be committed.
+openml_cc18_30/cache/
+openml_cc18_30/results/
+
+# The allowlisted, sanitized publication files remain tracked.
+!results/**/public_*.csv
+!results/**/public_*.json

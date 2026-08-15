@@ -1,0 +1,15 @@
+model_key,track_split,scenarios,exact_accuracy_percent,success_rate,mean_attempts,total_input_tokens,total_output_tokens,total_cost_usd,total_elapsed_seconds
+claude,local_extension10,10,60.0,0.8,0.9,443954.0,36968.0,6.2879,751.55
+claude,official_public_dev10,10,60.0,1.0,1.0,265940.0,20264.0,3.6727,554.03
+deepseek,local_extension10,10,10.0,0.4,1.0,3011857.0,72873.0,1.5926,1474.0
+deepseek,official_public_dev10,10,30.0,0.7,1.0,3877925.0,63347.0,1.8905999999999998,1290.39
+gemini_pro,local_extension10,10,0.0,0.0,0.8,0.0,0.0,0.0,137.26999999999998
+gemini_pro,official_public_dev10,10,0.0,0.0,4.0,0.0,0.0,0.0,602.56
+gpt,local_extension10,10,60.0,1.0,1.1,109032.0,17240.0,0.3559,764.88
+gpt,official_public_dev10,10,70.0,1.0,1.0,133770.0,22718.0,0.4491,683.52
+kimi,local_extension10,10,60.0,0.9,1.0,1746262.0,85098.0,2.4412,2482.44
+kimi,official_public_dev10,10,80.0,0.9,1.0,1515043.0,82502.0,2.2125,2553.2
+qwen,local_extension10,10,50.0,0.9,1.0,1878119.0,66370.0,2.2904,1689.5
+qwen,official_public_dev10,10,40.0,0.9,1.0,1593417.0,85324.0,2.4735,2027.77
+visorengine,local_extension10,10,100.0,1.0,1.4,207052.0,25444.0,0.0308,183.14
+visorengine,official_public_dev10,10,90.0,1.0,1.1,202881.0,23566.0,0.0299,133.51
